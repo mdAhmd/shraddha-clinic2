@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shraddha Clinic — Dr. Aroop Singh | General Physician & Skin Specialist in Seoni</title>
+<meta name="description" content="Shraddha Clinic by Dr. Aroop Singh — General Physician & Skin Specialist in Seoni, Madhya Pradesh. Book appointments via WhatsApp. 4.9★ rated (40 reviews)." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --bg:#fafaf7;
+    --bg-soft:#f3f2ed;
+    --ink:#0f0f0e;
+    --ink-soft:#3a3a36;
+    --muted:#7a7a74;
+    --line:#e9e8e1;
+    --accent:#0f0f0e;
+    --accent-soft:#1a4d3a;
+    --whatsapp:#25D366;
+    --shadow-sm:0 1px 2px rgba(15,15,14,.04), 0 1px 3px rgba(15,15,14,.04);
+    --shadow-md:0 4px 12px rgba(15,15,14,.06), 0 2px 4px rgba(15,15,14,.04);
+    --shadow-lg:0 24px 60px rgba(15,15,14,.08), 0 8px 20px rgba(15,15,14,.04);
+  }
+  html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+  body{
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  .serif{font-family:'Fraunces',Georgia,serif;font-optical-sizing:auto}
+  .container{max-width:1240px;margin:0 auto;padding:0 24px}
+  @media(min-width:768px){.container{padding:0 40px}}
+  @media(min-width:1200px){.container{padding:0 32px}}
+
+  /* ============ NAV ============ */
+  .nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:rgba(250,250,247,.85);
+    backdrop-filter:saturate(180%) blur(20px);
+    -webkit-backdrop-filter:saturate(180%) blur(20px);
+    border-bottom:1px solid transparent;
+    transition:all .3s ease;
+  }
+  .nav.scrolled{background:rgba(250,250,247,.92);border-bottom-color:var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+  .brand-mark{
+    width:36px;height:36px;border-radius:50%;
+    background:var(--ink);color:#fff;
+    display:grid;place-items:center;
+    font-family:'Fraunces',serif;font-weight:500;font-size:18px;
+  }
+  .brand-name{font-family:'Fraunces',serif;font-size:19px;font-weight:500;letter-spacing:-.01em}
+  .nav-links{display:none;gap:36px}
+  @media(min-width:900px){.nav-links{display:flex}}
+  .nav-links a{text-decoration:none;color:var(--ink-soft);font-size:14.5px;font-weight:500;transition:color .2s}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:10px 18px;background:var(--ink);color:#fff;
+    border-radius:999px;font-size:14px;font-weight:500;text-decoration:none;
+    transition:transform .2s, box-shadow .2s;
+  }
+  .nav-cta:hover{transform:translateY(-1px);box-shadow:var(--shadow-md)}
+  .nav-cta svg{width:14px;height:14px}
+
+  /* ============ HERO ============ */
+  .hero{
+    position:relative;padding:140px 0 80px;
+    background:
+      radial-gradient(ellipse at top right, rgba(26,77,58,.04), transparent 50%),
+      radial-gradient(ellipse at bottom left, rgba(15,15,14,.03), transparent 50%),
+      var(--bg);
+  }
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:60px;align-items:center}
+  @media(min-width:980px){.hero-grid{grid-template-columns:1.1fr .9fr;gap:80px}}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:6px 14px;border:1px solid var(--line);background:#fff;
+    border-radius:999px;font-size:12.5px;font-weight:500;color:var(--ink-soft);
+    letter-spacing:.02em;margin-bottom:28px;
+  }
+  .eyebrow-dot{width:6px;height:6px;border-radius:50%;background:var(--accent-soft);animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+  .hero h1{
+    font-family:'Fraunces',serif;font-weight:400;
+    font-size:clamp(42px, 6vw, 76px);line-height:1.02;
+    letter-spacing:-.025em;color:var(--ink);margin-bottom:24px;
+  }
+  .hero h1 em{font-style:italic;font-weight:300;color:var(--accent-soft)}
+  .hero p.lead{font-size:18px;color:var(--ink-soft);max-width:520px;margin-bottom:36px;line-height:1.65}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:48px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:16px 28px;border-radius:999px;
+    font-size:15px;font-weight:500;text-decoration:none;
+    transition:all .25s ease;cursor:pointer;border:none;font-family:inherit;
+  }
+  .btn-primary{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+  .btn-secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .btn-secondary:hover{border-color:var(--ink);transform:translateY(-2px)}
+  .btn svg{width:16px;height:16px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:32px 48px}
+  .meta-item{display:flex;flex-direction:column;gap:4px}
+  .meta-label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:500}
+  .meta-value{font-size:15px;font-weight:500;color:var(--ink);display:flex;align-items:center;gap:6px}
+  .stars{color:#f5a623;letter-spacing:1px;font-size:13px}
+
+  /* Hero visual */
+  .hero-visual{position:relative;height:560px}
+  .hero-img-main{
+    position:absolute;inset:0;
+    background-image:url('https://images.pexels.com/photos/10521230/pexels-photo-10521230.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=900');
+    background-size:cover;background-position:center;
+    border-radius:24px;
+    box-shadow:var(--shadow-lg);
+  }
+  .hero-img-main::after{
+    content:'';position:absolute;inset:0;border-radius:24px;
+    background:linear-gradient(180deg, transparent 60%, rgba(15,15,14,.1));
+  }
+  .floating-card{
+    position:absolute;background:#fff;border-radius:16px;
+    padding:16px 18px;box-shadow:var(--shadow-md);
+    display:flex;align-items:center;gap:12px;
+    border:1px solid rgba(255,255,255,.6);
+  }
+  .floating-card.fc-1{top:32px;left:-24px;animation:float 6s ease-in-out infinite}
+  .floating-card.fc-2{bottom:40px;right:-20px;animation:float 7s ease-in-out infinite reverse}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  .fc-icon{width:40px;height:40px;border-radius:12px;background:var(--bg-soft);display:grid;place-items:center}
+  .fc-icon svg{width:18px;height:18px;color:var(--ink)}
+  .fc-title{font-size:13px;font-weight:600;color:var(--ink);line-height:1.2}
+  .fc-sub{font-size:11.5px;color:var(--muted);margin-top:2px}
+  @media(max-width:980px){.hero-visual{height:420px}.floating-card{display:none}}
+
+  /* ============ MARQUEE ============ */
+  .marquee{
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    background:#fff;padding:22px 0;overflow:hidden;
+  }
+  .marquee-track{
+    display:flex;gap:60px;white-space:nowrap;
+    animation:scroll 40s linear infinite;
+  }
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .marquee-item{
+    display:inline-flex;align-items:center;gap:12px;
+    font-family:'Fraunces',serif;font-size:22px;color:var(--ink-soft);
+    font-style:italic;font-weight:300;
+  }
+  .marquee-item svg{width:6px;height:6px;color:var(--muted)}
+
+  /* ============ SECTIONS ============ */
+  section{padding:120px 0;position:relative}
+  @media(max-width:768px){section{padding:80px 0}}
+  .section-head{text-align:center;max-width:680px;margin:0 auto 72px}
+  .section-label{
+    font-size:12.5px;font-weight:500;color:var(--muted);
+    text-transform:uppercase;letter-spacing:.14em;margin-bottom:18px;
+    display:inline-flex;align-items:center;gap:10px;
+  }
+  .section-label::before,.section-label::after{content:'';width:24px;height:1px;background:var(--muted)}
+  .section-title{
+    font-family:'Fraunces',serif;font-weight:400;
+    font-size:clamp(34px, 4.5vw, 54px);line-height:1.08;
+    letter-spacing:-.02em;margin-bottom:18px;
+  }
+  .section-title em{font-style:italic;color:var(--accent-soft)}
+  .section-sub{font-size:17px;color:var(--ink-soft);line-height:1.6}
+
+  /* ============ SERVICES ============ */
+  .services{background:var(--bg)}
+  .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .service-card{
+    background:#fff;border:1px solid var(--line);border-radius:20px;
+    padding:32px;transition:all .3s ease;position:relative;overflow:hidden;
+  }
+  .service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:transparent}
+  .service-num{
+    font-family:'Fraunces',serif;font-size:14px;color:var(--muted);
+    margin-bottom:24px;display:block;
+  }
+  .service-icon{
+    width:56px;height:56px;border-radius:14px;background:var(--bg-soft);
+    display:grid;place-items:center;margin-bottom:24px;
+    transition:background .3s;
+  }
+  .service-card:hover .service-icon{background:var(--ink);color:#fff}
+  .service-icon svg{width:26px;height:26px;transition:color .3s}
+  .service-card:hover .service-icon svg{color:#fff}
+  .service-card h3{font-family:'Fraunces',serif;font-size:22px;font-weight:500;margin-bottom:10px;letter-spacing:-.01em}
+  .service-card p{font-size:14.5px;color:var(--ink-soft);line-height:1.6}
+
+  /* ============ ABOUT / DOCTOR ============ */
+  .about{background:#fff}
+  .about-grid{display:grid;grid-template-columns:1fr;gap:60px;align-items:center}
+  @media(min-width:980px){.about-grid{grid-template-columns:.9fr 1.1fr;gap:80px}}
+  .about-img-wrap{position:relative}
+  .about-img{
+    aspect-ratio:4/5;background:var(--bg-soft);
+    border-radius:24px;overflow:hidden;
+    background-image:url('https://images.pexels.com/photos/4173251/pexels-photo-4173251.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=900');
+    background-size:cover;background-position:center;
+  }
+  .about-stat{
+    position:absolute;bottom:-24px;right:-24px;background:var(--ink);color:#fff;
+    padding:24px 28px;border-radius:18px;
+    display:flex;flex-direction:column;gap:4px;
+    box-shadow:var(--shadow-lg);
+  }
+  .about-stat-num{font-family:'Fraunces',serif;font-size:42px;line-height:1;font-weight:400}
+  .about-stat-label{font-size:12px;color:rgba(255,255,255,.7);letter-spacing:.04em}
+  @media(max-width:980px){.about-stat{right:24px}}
+  .about-content .section-label{justify-content:flex-start;margin-bottom:24px}
+  .about-content .section-label::before{display:none}
+  .about-content h2{text-align:left;margin-bottom:24px}
+  .doctor-name{
+    font-family:'Fraunces',serif;font-size:32px;font-weight:500;
+    letter-spacing:-.01em;margin-bottom:6px;
+  }
+  .doctor-role{color:var(--accent-soft);font-weight:500;font-size:15px;margin-bottom:24px}
+  .about-content p{font-size:16px;color:var(--ink-soft);margin-bottom:18px;line-height:1.75}
+  .creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+  .cred{
+    padding:8px 14px;background:var(--bg);border:1px solid var(--line);
+    border-radius:999px;font-size:13px;color:var(--ink-soft);font-weight:500;
+  }
+
+  /* ============ REVIEWS ============ */
+  .reviews{background:var(--bg)}
+  .reviews-rating{
+    display:inline-flex;align-items:center;gap:16px;
+    padding:24px 32px;background:#fff;border:1px solid var(--line);
+    border-radius:18px;margin-bottom:48px;box-shadow:var(--shadow-sm);
+  }
+  .rating-big{font-family:'Fraunces',serif;font-size:48px;line-height:1;font-weight:400}
+  .rating-info{display:flex;flex-direction:column;gap:4px}
+  .rating-stars{color:#f5a623;font-size:16px;letter-spacing:2px}
+  .rating-count{font-size:13px;color:var(--muted)}
+  .reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .review-card{
+    background:#fff;border:1px solid var(--line);border-radius:20px;
+    padding:32px;transition:all .3s;
+  }
+  .review-card:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
+  .review-stars{color:#f5a623;font-size:14px;letter-spacing:2px;margin-bottom:16px}
+  .review-text{font-size:15px;color:var(--ink-soft);line-height:1.7;margin-bottom:24px;font-style:italic}
+  .review-author{display:flex;align-items:center;gap:12px}
+  .review-avatar{
+    width:44px;height:44px;border-radius:50%;
+    background:var(--bg-soft);display:grid;place-items:center;
+    font-family:'Fraunces',serif;font-weight:500;color:var(--ink);
+  }
+  .review-name{font-size:14px;font-weight:600;color:var(--ink)}
+  .review-date{font-size:12px;color:var(--muted)}
+
+  /* ============ APPOINTMENT ============ */
+  .appointment{
+    background:var(--ink);color:#fff;
+    background-image:
+      radial-gradient(ellipse at top right, rgba(26,77,58,.25), transparent 50%),
+      radial-gradient(ellipse at bottom left, rgba(245,166,35,.05), transparent 50%);
+  }
+  .appointment .section-label{color:rgba(255,255,255,.5)}
+  .appointment .section-label::before,.appointment .section-label::after{background:rgba(255,255,255,.3)}
+  .appointment .section-title{color:#fff}
+  .appointment .section-sub{color:rgba(255,255,255,.7)}
+  .appt-grid{display:grid;grid-template-columns:1fr;gap:40px}
+  @media(min-width:900px){.appt-grid{grid-template-columns:1fr 1.1fr;gap:60px;align-items:start}}
+  .appt-info{padding-top:20px}
+  .appt-info h3{font-family:'Fraunces',serif;font-size:28px;font-weight:400;margin-bottom:20px;letter-spacing:-.01em}
+  .appt-info p{color:rgba(255,255,255,.7);margin-bottom:32px;line-height:1.7}
+  .info-list{display:flex;flex-direction:column;gap:20px}
+  .info-item{display:flex;align-items:flex-start;gap:16px}
+  .info-icon{
+    width:44px;height:44px;border-radius:12px;
+    background:rgba(255,255,255,.08);display:grid;place-items:center;flex-shrink:0;
+  }
+  .info-icon svg{width:18px;height:18px;color:#fff}
+  .info-text-label{font-size:12px;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
+  .info-text-value{font-size:15px;color:#fff;font-weight:500;line-height:1.5}
+
+  .appt-form{
+    background:#fff;color:var(--ink);
+    border-radius:24px;padding:40px;box-shadow:var(--shadow-lg);
+  }
+  @media(max-width:600px){.appt-form{padding:28px}}
+  .form-title{font-family:'Fraunces',serif;font-size:24px;font-weight:500;margin-bottom:8px;letter-spacing:-.01em}
+  .form-sub{font-size:14px;color:var(--muted);margin-bottom:32px}
+  .form-group{margin-bottom:18px}
+  .form-group label{
+    display:block;font-size:13px;font-weight:500;color:var(--ink-soft);
+    margin-bottom:8px;letter-spacing:.01em;
+  }
+  .form-control{
+    width:100%;padding:14px 16px;
+    border:1px solid var(--line);border-radius:12px;
+    background:#fff;font-size:15px;font-family:inherit;color:var(--ink);
+    transition:border-color .2s, box-shadow .2s;
+  }
+  .form-control:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(15,15,14,.06)}
+  textarea.form-control{resize:vertical;min-height:100px;font-family:inherit}
+  .form-row{display:grid;grid-template-columns:1fr;gap:18px}
+  @media(min-width:600px){.form-row{grid-template-columns:1fr 1fr}}
+  .form-submit{
+    width:100%;padding:16px;margin-top:8px;
+    background:var(--whatsapp);color:#fff;border:none;border-radius:12px;
+    font-size:15px;font-weight:600;font-family:inherit;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    transition:transform .2s, box-shadow .2s;
+  }
+  .form-submit:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(37,211,102,.3)}
+  .form-submit svg{width:18px;height:18px}
+  .form-note{font-size:12px;color:var(--muted);text-align:center;margin-top:16px}
+
+  /* ============ MAP ============ */
+  .map-section{background:#fff;padding:120px 0 0}
+  .map-wrap{
+    border-radius:24px;overflow:hidden;
+    box-shadow:var(--shadow-md);border:1px solid var(--line);
+    margin-top:48px;position:relative;
+  }
+  .map-wrap iframe{display:block;width:100%;height:480px;border:0}
+  .map-card{
+    position:absolute;top:24px;left:24px;
+    background:#fff;padding:20px 24px;border-radius:16px;
+    box-shadow:var(--shadow-lg);max-width:280px;
+  }
+  .map-card h4{font-family:'Fraunces',serif;font-size:17px;font-weight:500;margin-bottom:6px}
+  .map-card p{font-size:13px;color:var(--ink-soft);line-height:1.5}
+  .map-card a{display:inline-flex;align-items:center;gap:6px;margin-top:10px;color:var(--accent-soft);font-size:13px;font-weight:600;text-decoration:none}
+  @media(max-width:700px){.map-card{position:static;max-width:100%;border-radius:0 0 16px 16px}.map-wrap{border-radius:16px}}
+
+  /* ============ FOOTER ============ */
+  footer{background:var(--bg);padding:80px 0 32px;border-top:1px solid var(--line)}
+  .footer-grid{display:grid;grid-template-columns:1fr;gap:40px;margin-bottom:60px}
+  @media(min-width:768px){.footer-grid{grid-template-columns:2fr 1fr 1fr;gap:60px}}
+  .footer-brand .brand{margin-bottom:16px}
+  .footer-brand p{color:var(--muted);font-size:14px;line-height:1.7;max-width:340px}
+  .footer-col h5{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-bottom:18px;color:var(--ink)}
+  .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .footer-col a{color:var(--ink-soft);text-decoration:none;font-size:14.5px;transition:color .2s}
+  .footer-col a:hover{color:var(--ink)}
+  .footer-bottom{
+    padding-top:32px;border-top:1px solid var(--line);
+    display:flex;flex-direction:column;gap:12px;
+    justify-content:space-between;align-items:center;text-align:center;
+  }
+  @media(min-width:600px){.footer-bottom{flex-direction:row;text-align:left}}
+  .footer-bottom p{font-size:13px;color:var(--muted)}
+  .social{display:flex;gap:10px}
+  .social a{
+    width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--line);
+    display:grid;place-items:center;transition:all .2s;
+  }
+  .social a:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+  .social a svg{width:15px;height:15px}
+
+  /* ============ FLOATING WHATSAPP ============ */
+  .wa-float{
+    position:fixed;bottom:24px;right:24px;z-index:99;
+    width:56px;height:56px;border-radius:50%;
+    background:var(--whatsapp);color:#fff;
+    display:grid;place-items:center;
+    box-shadow:0 8px 24px rgba(37,211,102,.4);
+    text-decoration:none;transition:transform .2s;
+  }
+  .wa-float:hover{transform:scale(1.08)}
+  .wa-float svg{width:28px;height:28px}
+  .wa-float::after{
+    content:'';position:absolute;inset:-4px;border-radius:50%;
+    background:var(--whatsapp);opacity:.3;z-index:-1;
+    animation:ring 2s infinite;
+  }
+  @keyframes ring{0%{transform:scale(.9);opacity:.5}100%{transform:scale(1.4);opacity:0}}
+
+  /* ============ ANIMATIONS ============ */
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .8s ease, transform .8s ease}
+  .reveal.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- ============ NAVIGATION ============ -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <div class="brand-mark">S</div>
+      <span class="brand-name">Shraddha Clinic</span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">Doctor</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="#appointment" class="nav-cta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z"/></svg>
+      Book Appointment
+    </a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="reveal">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Now accepting new patients
+        </div>
+        <h1>Care that <em>listens</em>, heals that <em>lasts</em>.</h1>
+        <p class="lead">Personalised, evidence-based treatment in a calm and modern space. Dr. Aroop Singh brings years of hospital experience to every consultation at Shraddha Clinic, Seoni.</p>
+        <div class="hero-actions">
+          <a href="#appointment" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            Book via WhatsApp
+          </a>
+          <a href="tel:+919713529653" class="btn btn-secondary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Clinic
+          </a>
+        </div>
+        <div class="hero-meta">
+          <div class="meta-item">
+            <span class="meta-label">Google Rating</span>
+            <span class="meta-value"><span class="stars">★★★★★</span> 4.9 / 5</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Reviews</span>
+            <span class="meta-value">40+ verified</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Specialist</span>
+            <span class="meta-value">Physician · Skin</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-img-main"></div>
+        <div class="floating-card fc-1">
+          <div class="fc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <div>
+            <div class="fc-title">Patient-First Care</div>
+            <div class="fc-sub">Trusted by families in Seoni</div>
+          </div>
+        </div>
+        <div class="floating-card fc-2">
+          <div class="fc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <div class="fc-title">Mon–Sat · 10am–8pm</div>
+            <div class="fc-sub">Walk-ins & appointments</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span class="marquee-item">General Physician <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Skin Specialist <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Family Medicine <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Preventive Care <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Diabetes & BP <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Skin & Dermatology <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Fever & Infection <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Emergency Care <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <!-- duplicate for seamless loop -->
+    <span class="marquee-item">General Physician <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Skin Specialist <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Family Medicine <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Preventive Care <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Diabetes & BP <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Skin & Dermatology <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Fever & Infection <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+    <span class="marquee-item">Emergency Care <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="3"/></svg></span>
+  </div>
+</div>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label">Our Services</span>
+      <h2 class="section-title">Comprehensive care, <em>under one roof</em></h2>
+      <p class="section-sub">From everyday concerns to specialised treatment, Dr. Aroop Singh provides thoughtful, thorough care for every member of your family.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <span class="service-num">01</span>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7Z"/></svg>
+        </div>
+        <h3>General Physician</h3>
+        <p>Routine check-ups, fever, infections, cold & cough, fatigue and full-body wellness assessments for all ages.</p>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-num">02</span>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+        </div>
+        <h3>Skin Specialist</h3>
+        <p>Acne, pigmentation, eczema, allergies, hair fall and routine dermatology consultations with personalised plans.</p>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-num">03</span>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+        </div>
+        <h3>Diabetes & BP</h3>
+        <p>Long-term management of diabetes, hypertension and lifestyle-related conditions with regular monitoring.</p>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-num">04</span>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>Family Medicine</h3>
+        <p>Paediatric to geriatric care — vaccinations, growth checks, women's health and senior wellness.</p>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-num">05</span>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Preventive Care</h3>
+        <p>Health screenings, diet & lifestyle guidance, and routine bloodwork to keep small issues from becoming big ones.</p>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-num">06</span>
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        </div>
+        <h3>Emergency Care</h3>
+        <p>Trained emergency medical officer with on-the-spot response for acute illness and minor injuries.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT / DOCTOR ============ -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-img"></div>
+        <div class="about-stat">
+          <span class="about-stat-num">10+</span>
+          <span class="about-stat-label">Years of practice</span>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <span class="section-label">Meet the Doctor</span>
+        <h2 class="section-title">Compassionate care, <em>rooted in experience</em></h2>
+        <h3 class="doctor-name">Dr. Aroop Singh</h3>
+        <p class="doctor-role">General Physician &amp; Skin Specialist</p>
+        <p>Dr. Aroop Singh completed his medical graduation from Bhopal and went on to gain wide-ranging clinical experience across some of central India's most respected hospitals.</p>
+        <p>He has served as a physician at Jeevan Jyoti Hospital in Allahabad, Orange City Hospital in Nagpur, and Khobragade Multispeciality Hospital in Nagpur. He also worked as an Emergency Medical Officer with BVG on the 108 ambulance service, handling critical care on the front lines.</p>
+        <p>Today, he brings that depth of experience home — practicing at his own <strong>Shraddha Clinic</strong> in Seoni, where every patient is treated with the time, attention and dignity they deserve.</p>
+        <div class="creds">
+          <span class="cred">MBBS — Bhopal</span>
+          <span class="cred">General Physician</span>
+          <span class="cred">Dermatology</span>
+          <span class="cred">Emergency Medicine</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label">Patient Stories</span>
+      <h2 class="section-title">Loved by the <em>community of Seoni</em></h2>
+      <p class="section-sub">Real reviews from patients who trust Shraddha Clinic with their family's health.</p>
+    </div>
+    <div class="reveal" style="text-align:center">
+      <div class="reviews-rating">
+        <div class="rating-big">4.9</div>
+        <div class="rating-info">
+          <div class="rating-stars">★★★★★</div>
+          <div class="rating-count">Based on 40 Google reviews</div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Doctor sahab bahut hi acche hain. Time lekar sunte hain aur sahi ilaaj karte hain. Clinic bhi saf hai aur staff bhi cooperative."</p>
+        <div class="review-author">
+          <div class="review-avatar">R</div>
+          <div>
+            <div class="review-name">Rajesh Verma</div>
+            <div class="review-date">Verified Patient</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Skin problem ke liye gayi thi, Dr. Aroop Singh ne bahut achi guidance di. Results bhi ache mile aur follow up bhi proper."</p>
+        <div class="review-author">
+          <div class="review-avatar">P</div>
+          <div>
+            <div class="review-name">Priya Sharma</div>
+            <div class="review-date">Verified Patient</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Family ke sabhi ka ilaaj yahin karate hain. Genuinely caring doctor — recommend karta hoon Shraddha Clinic ko."</p>
+        <div class="review-author">
+          <div class="review-avatar">A</div>
+          <div>
+            <div class="review-name">Anil Patel</div>
+            <div class="review-date">Verified Patient</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPOINTMENT + CONTACT ============ -->
+<section class="appointment" id="appointment">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label">Book a Visit</span>
+      <h2 class="section-title">Reserve your <em>appointment</em></h2>
+      <p class="section-sub">Fill the form below and your request goes straight to Dr. Aroop Singh's WhatsApp — quick confirmation, no waiting.</p>
+    </div>
+    <div class="appt-grid">
+      <div class="appt-info reveal">
+        <h3>Why book ahead?</h3>
+        <p>A short pre-visit note helps the doctor prepare for your consultation, so your time at the clinic is spent on what matters — your health.</p>
+        <div class="info-list">
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="info-text-label">Phone</div>
+              <div class="info-text-value">097135 29653</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="info-text-label">Address</div>
+              <div class="info-text-value">Chhindwara Chowk, Math Mandir Road,<br>Near Shivaye Medical Store, Opp. Sulabh Complex,<br>Adhunik Colony, Seoni, MP — 480661</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <div class="info-text-label">Timings</div>
+              <div class="info-text-value">Mon – Sat · 10:00 AM – 8:00 PM</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="appt-form reveal" id="apptForm" onsubmit="return sendWhatsApp(event)">
+        <div class="form-title">Request an Appointment</div>
+        <div class="form-sub">We'll confirm your slot on WhatsApp within minutes.</div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input class="form-control" type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input class="form-control" type="tel" id="phone" name="phone" placeholder="10-digit mobile" required pattern="[0-9]{10}" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Preferred Date</label>
+            <input class="form-control" type="date" id="date" name="date" />
+          </div>
+          <div class="form-group">
+            <label for="time">Preferred Time</label>
+            <input class="form-control" type="time" id="time" name="time" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="concern">Health Concern</label>
+          <textarea class="form-control" id="concern" name="concern" placeholder="Briefly describe your concern (fever, skin issue, routine check-up, etc.)" required></textarea>
+        </div>
+
+        <button type="submit" class="form-submit">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          Send via WhatsApp
+        </button>
+        <div class="form-note">Your details are sent only to the clinic's WhatsApp.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAP ============ -->
+<section class="map-section" id="contact">
+  <div class="container">
+    <div class="section-head reveal" style="margin-bottom:24px">
+      <span class="section-label">Find Us</span>
+      <h2 class="section-title">Visit <em>Shraddha Clinic</em></h2>
+      <p class="section-sub">Chhindwara Chowk, Math Mandir Road, near Shivaye Medical Store, opposite Sulabh Complex, Adhunik Colony, Seoni, Madhya Pradesh 480661.</p>
+    </div>
+    <div class="map-wrap reveal">
+      <iframe
+        src="https://www.google.com/maps?q=Shraddha+Clinic+Seoni+Madhya+Pradesh&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen
+        title="Shraddha Clinic Location"></iframe>
+      <div class="map-card">
+        <h4>Shraddha Clinic</h4>
+        <p>Adhunik Colony, Seoni, MP — 480661</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Shraddha+Clinic+Seoni+Madhya+Pradesh" target="_blank" rel="noopener">
+          Get Directions
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <div class="brand-mark">S</div>
+          <span class="brand-name">Shraddha Clinic</span>
+        </a>
+        <p>General Physician &amp; Skin Specialist clinic by Dr. Aroop Singh in Seoni, Madhya Pradesh. Care that listens, heals that last.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">Doctor</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#appointment">Appointment</a></li>
+          <li><a href="#contact">Location</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="tel:+919713529653">097135 29653</a></li>
+          <li><a href="https://wa.me/919713529653" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:info@shraddhaclinic.in">info@shraddhaclinic.in</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Shraddha+Clinic+Seoni+Madhya+Pradesh" target="_blank" rel="noopener">Get Directions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Shraddha Clinic. All rights reserved.</p>
+      <div class="social">
+        <a href="https://wa.me/919713529653" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24z"/></svg>
+        </a>
+        <a href="tel:+919713529653" aria-label="Call">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Shraddha+Clinic+Seoni+Madhya+Pradesh" target="_blank" rel="noopener" aria-label="Location">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING WHATSAPP ============ -->
+<a class="wa-float" href="https://wa.me/919713529653?text=Hello%20Shraddha%20Clinic%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Nav scroll state
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 12);
+  window.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }});
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Set minimum date to today
+  const dateInput = document.getElementById('date');
+  if (dateInput) {
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.min = today;
+  }
+
+  // WhatsApp submission
+  function sendWhatsApp(e){
+    e.preventDefault();
+    const name    = document.getElementById('name').value.trim();
+    const phone   = document.getElementById('phone').value.trim();
+    const date    = document.getElementById('date').value;
+    const time    = document.getElementById('time').value;
+    const concern = document.getElementById('concern').value.trim();
+
+    if (!name || !phone || !concern){
+      alert('Please fill in your name, phone and concern.');
+      return false;
+    }
+    if (!/^[0-9]{10}$/.test(phone)){
+      alert('Please enter a valid 10-digit mobile number.');
+      return false;
+    }
+
+    const niceDate = date ? new Date(date).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'}) : 'Flexible';
+    const niceTime = time ? formatTime(time) : 'Flexible';
+
+    const msg =
+`Hello Shraddha Clinic,
+
+I would like to book an appointment.
+
+👤 Name: ${name}
+📞 Phone: ${phone}
+📅 Preferred Date: ${niceDate}
+🕒 Preferred Time: ${niceTime}
+🩺 Concern: ${concern}
+
+Please confirm the slot. Thank you!`;
+
+    const url = `https://wa.me/919713529653?text=${encodeURIComponent(msg)}`;
+    window.open(url, '_blank');
+    return false;
+  }
+
+  function formatTime(t){
+    const [h,m] = t.split(':');
+    const hr = parseInt(h,10);
+    const ampm = hr >= 12 ? 'PM' : 'AM';
+    const hh = hr % 12 || 12;
+    return `${hh}:${m} ${ampm}`;
+  }
+
+  // Smooth nav links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      const id = a.getAttribute('href');
+      if (id.length > 1){
+        const el = document.querySelector(id);
+        if (el){
+          e.preventDefault();
+          window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY - 70, behavior:'smooth'});
+        }
+      }
+    });
+  });
+</script>
+</body>
+</html>
